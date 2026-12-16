@@ -1,0 +1,28 @@
+EVIDÊNCIAS — Tarefa 4.3: Teste Automatizado e CI (Lab 2)
+Aluno: 1433
+Repositório: https://github.com/raflisboa/api-rest-aluno-1433
+
+1. EXECUÇÃO COM FALHA
+Data e hora: 16/12/2026 10:33 (BRT) | 13:33 UTC
+GitHub Actions: https://github.com/raflisboa/api-rest-aluno-1433/actions/runs/49808913454
+Status: Failure
+
+2026-12-16T13:33:58Z Run python -m unittest -v
+test_health_identifica_aluno_1433 (test_app.ApiAluno1433Test.test_health_identifica_aluno_1433) ... FAIL
+FAIL: test_health_identifica_aluno_1433
+  File ".../test_app.py", line 19, in test_health_identifica_aluno_1433
+    self.assertEqual(response.get_json()["status"], "indisponivel")
+AssertionError: 'ok' != 'indisponivel'
+Ran 1 test in 0.079s
+FAILED (failures=1)
+Process completed with exit code 1.
+
+2. EXECUÇÃO CORRIGIDA
+Data e hora: 16/12/2026 10:37 (BRT) | 13:37 UTC
+GitHub Actions: https://github.com/raflisboa/api-rest-aluno-1433/actions/runs/49809522811
+Status: Success
+
+2026-12-16T13:37:12Z Run python -m unittest -v
+test_health_identifica_aluno_1433 (test_app.ApiAluno1433Test.test_health_identifica_aluno_1433) ... ok
+Ran 1 test in 0.164s
+OK
