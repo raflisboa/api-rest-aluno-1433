@@ -16,7 +16,7 @@ class ApiAluno1433Test(unittest.TestCase):
         self.assertEqual(response.headers["X-Tag"], "aluno-1433")
         self.assertEqual(response.get_json()["servico"], SERVICO)
         self.assertEqual(response.get_json()["tag"], TAG)
-        self.assertEqual(response.get_json()["status"], "indisponivel")
+        self.assertEqual(response.get_json()["status"], "ok")
 
 
 if __name__ == "__main__":
